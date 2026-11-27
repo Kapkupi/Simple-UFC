@@ -23,6 +23,10 @@ The print is designed with a 0.4mm nozzle in mind and a layer height of
 0.2mm. The picture above uses a 0.2mm nozzle for the buttons (except for the master caution)
 but 0.4mm should also work well enough, I took attention to that. Printed with PLA.
 
+Note: After a few updates I highly recommend that all parts or at least the buttons and top
+part be printed using the same nozzle size or tolerance issues might occur. Be it only with
+a 0.2mm or 0.4mm nozzle only use one.
+
 The top should be printed on its biggest plane. The bottom should be printed
 on its side, so that one side with latches is on the printing plate and
 one is above. Additionally you should activate supports for the bottom.
