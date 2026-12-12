@@ -8,6 +8,7 @@ and smaller "A" for better printing.)
 <img width="1567" height="1016" alt="Screenshot 2026-12-12 155139" src="https://github.com/user-attachments/assets/bfc7ef8c-3f30-4acb-9b39-c0d34b347c71" />
 (solidworks assembly)
 
+
 I made this as a first step towards a somewhat full flight sim setup and 
 because I still had this 4x4 macro pad lying around, unused.
 
