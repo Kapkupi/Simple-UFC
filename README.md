@@ -6,8 +6,11 @@ and smaller "A" for better printing.)
 
 
 <img width="1468" height="1030" alt="Screenshot 2026-12-12 155205" src="https://github.com/user-attachments/assets/89263204-c4d2-4104-a2aa-7fa9d2c99b82" />
+
 (.step)
+
 <img width="1567" height="1016" alt="Screenshot 2026-12-12 155139" src="https://github.com/user-attachments/assets/bfc7ef8c-3f30-4acb-9b39-c0d34b347c71" />
+
 (solidworks assembly)
 
 
